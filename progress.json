@@ -3,9 +3,6 @@
  "notes": {
   "w1d1": ""
  },
- "tests": {},
- "refl": {},
- "books": {},
  "name": "Samrat Ghimire",
  "days": [
   "2026-11-04",
@@ -22,6 +19,24 @@
   "acc": 0
  },
  "posts": {},
+ "ml": {
+  "start": "",
+  "w": {
+   "1": {
+    "check": {},
+    "gate": {},
+    "paperH": "0"
+   }
+  },
+  "paper": {},
+  "posts": {},
+  "profile": {},
+  "career": {},
+  "revisited": {}
+ },
+ "tests": {},
+ "refl": {},
+ "books": {},
  "know": {},
  "built": {
   "w1d1": false

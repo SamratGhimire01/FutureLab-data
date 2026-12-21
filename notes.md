@@ -1,3 +1,3 @@
 # My Future Lab notes
 
-Level 1 (Newcomer) | 0/156 days | streak 1 days | 11 h tracked
+Current week 1 | 0/34 gates cleared | streak 0 days
