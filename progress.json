@@ -18,8 +18,8 @@
   "2026-12-24": 251656
  },
  "timer": {
-  "running": false,
-  "startedAt": 0,
+  "running": true,
+  "startedAt": 1798133768780,
   "acc": 0
  },
  "posts": {},
@@ -36,7 +36,7 @@
   },
   "day": {
    "1-1": {
-    "last": 2
+    "last": 0
    }
   },
   "paper": {},
