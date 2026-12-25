@@ -45,7 +45,7 @@
   "paper": {},
   "posts": {
    "1": {
-    "text": "[Hook: a number or a problem from Week 1]\n\nWhat I built: [edit: what I built, on which public dataset]\nWhat broke: [edit: the exact input or step]\nHow I found it: [edit]\nThe real number after the fix: [edit: only a number you measured]\n\nLesson: [edit: one line]\n\n[edit: one question to the reader]\n\n#MachineLearning #FraudDetection #DataScience",
+    "text": "",
     "edited": false,
     "posted": false,
     "date": "2026-12-21"
@@ -69,5 +69,5 @@
  },
  "checks": {},
  "verified": {},
- "rev": 35
+ "rev": 36
 }
