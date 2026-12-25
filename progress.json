@@ -37,7 +37,7 @@
   "day": {
    "1-1": {
     "last": 2,
-    "step": "know"
+    "step": "learn"
    }
   },
   "paper": {},
@@ -67,5 +67,5 @@
  },
  "checks": {},
  "verified": {},
- "rev": 7
+ "rev": 8
 }
