@@ -20,8 +20,8 @@
   "2026-12-25": 6128
  },
  "timer": {
-  "running": false,
-  "startedAt": 0,
+  "running": true,
+  "startedAt": 1798273434959,
   "acc": 0
  },
  "posts": {},
@@ -69,5 +69,5 @@
  },
  "checks": {},
  "verified": {},
- "rev": 50
+ "rev": 51
 }
