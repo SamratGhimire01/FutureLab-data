@@ -39,7 +39,10 @@
   "day": {
    "1-1": {
     "last": 1,
-    "step": "learn"
+    "step": "learn",
+    "vt": {
+     "1": 89
+    }
    }
   },
   "paper": {},
@@ -69,5 +72,5 @@
  },
  "checks": {},
  "verified": {},
- "rev": 52
+ "rev": 55
 }
