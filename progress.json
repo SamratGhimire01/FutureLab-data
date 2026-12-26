@@ -58,7 +58,8 @@
    "6": false
   },
   "career": {},
-  "revisited": {}
+  "revisited": {},
+  "nostop": true
  },
  "tests": {},
  "refl": {},
@@ -72,5 +73,5 @@
  },
  "checks": {},
  "verified": {},
- "rev": 80
+ "rev": 82
 }
